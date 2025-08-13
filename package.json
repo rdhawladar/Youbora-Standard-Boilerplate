@@ -1,0 +1,22 @@
+{
+  "name": "youbora-test",
+  "version": "1.0.0",
+  "description": "Test implementation for Youbora Analytics",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "npaw-plugin": "^7.3.15"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "vite": "^7.1.2"
+  }
+}
